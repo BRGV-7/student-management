@@ -2,9 +2,9 @@ function studentDetails() {
     console.log("Student Details");
 }
 
-function attendance() {
-    console.log("Attendance Module");
+function marks() {
+    console.log("Marks Module");
 }
 
 studentDetails();
-attendance();
+marks();
