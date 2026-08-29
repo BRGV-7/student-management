@@ -4,7 +4,7 @@
   "description": "Student Management System",
   "main": "Student.js",
   "scripts": {
-    "lint": "eslint .",
+    "lint": "node ./node_modules/eslint/bin/eslint.js .",
     "test": "node test.js"
   },
   "keywords": [],
