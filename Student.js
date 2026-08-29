@@ -1,5 +1,5 @@
 function studentDetails() {
-    console.log("Student Details");
+    console.log("Attendance Team Version");
 }
 
 function attendance() {
